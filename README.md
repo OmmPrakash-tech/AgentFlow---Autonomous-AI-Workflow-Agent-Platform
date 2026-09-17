@@ -2,7 +2,7 @@
 
 A local-model orchestration platform with a Spring Boot business API, a Python LangGraph engine, and a React execution control center. Runs plan work, request confined tools, collect evidence, evaluate progress, pause for exact-action approvals, and produce Markdown reports.
 
-**Status: working portfolio implementation; the full specification remains partial.** See [implementation status](docs/implementation-status.md) for measured results and remaining acceptance gates. Latest code verification: **47 tests passed**, all application images built, and the assembled stack passed its smoke check. A real local Qwen guided code inspection completed with an exported evidence-backed report. No model accuracy claims are made.
+**Status: working portfolio implementation; the full specification remains partial.** See [final verification](docs/final-verification.md) for current measured results and [implementation status](docs/implementation-status.md) for the historical delivery snapshot. Latest local verification: **65 tests passed**, all application images built, and the assembled stack passed its smoke check. A real local Qwen guided code inspection completed with an exported evidence-backed report. No model accuracy claims are made.
 
 ## Architecture
 
